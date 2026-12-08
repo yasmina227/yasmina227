@@ -55,14 +55,14 @@ When I'm building interfaces or backend APIs, I care about readable architecture
 
 ---
 
-## 📈 Animated Activity & Stats
+## 📈  Activity & Stats
 
 <p align="center">
-  <img src="https://github.com/yasmina227/yasmina227/blob/output/github-contribution-grid-snake.svg" width="100%" alt="Animated Contribution Snake" />
+  <img src="https://raw.githubusercontent.com/yasmina227/yasmina227/output/github-contribution-grid-snake.svg" width="100%" alt="Animated Contribution Snake" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=yasmina227&bg_color=FFF5F8&color=5C3344&line=D48399&point=E89EB8&area=true&area_color=FADADD&hide_border=true&radius=12" width="100%" alt="Soft Pink GitHub Activity Graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yasmina227&theme=rose_pine" width="100%" alt="GitHub Activity & Profile Details" />
 </p>
 
 <p align="center">
