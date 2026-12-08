@@ -55,19 +55,15 @@ When I'm building interfaces or backend APIs, I care about readable architecture
 
 ---
 
-## 📈  Activity & Stats
+## 📈 Activity & Stats
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/yasmina227/yasmina227/output/github-contribution-grid-snake.svg" width="100%" alt="Animated Contribution Snake" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yasmina227&theme=rose_pine" width="100%" alt="GitHub Activity & Profile Details" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yasmina227&show_icons=true&bg_color=FFF5F8&title_color=D48399&text_color=5C3344&icon_color=E89EB8&border_color=F4C2D7&border_radius=12" alt="GitHub Stats" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=yasmina227&background=FFF5F8&border=F4C2D7&border_radius=12&ring=E89EB8&fire=D48399&currStreakLabel=D48399&sideNums=5C3344&sideLabels=5C3344&currStreakNum=5C3344" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=yasmina227&theme=rose_pine_dawn" alt="Repositories by Language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=yasmina227&theme=rose_pine_dawn" alt="Most Commit Language" />
 </p>
 
 ---
