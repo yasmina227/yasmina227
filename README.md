@@ -1,66 +1,33 @@
+<div align="center">
 
-<h1>Hi there, I'm Yasmina 👋</h1>
-<h2>MERN Stack Developer | Competitive Programmer </h2>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=D48399&center=true&vCenter=true&width=720&lines=Hi+there%2C+I'm+Yasmina+%F0%9F%91%8B;MERN+Stack+Developer+%7C+Competitive+Programmer;CS+Student+%7C+Problem+Solver+%26+Builder" alt="Typing SVG" />
 
-
----
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Main%20Focus-Full%20Stack%20Web%20Development-FF69B4?style=for-the-badge&logoColor=white" alt="Main Focus">
-  <img src="https://img.shields.io/badge/Education-Computer%20Science%20Student-FFB6C1?style=for-the-badge&logoColor=black" alt="Education">
-</p>
-
----
-
-## 🐾 About Me 
-
-I am a passionate Full-Stack Developer specializing in the **MERN Stack**, with a strong foundation in **Computer Science** and **Competitive Programming**. I focus on building scalable, clean-code web applications with great user experiences.
-
-
-
-## 🛠️ Tech Stack & Skills 
-
-### 🌐 Frontend & UI
-<p align="left">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" alt="Tailwind CSS">
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap">
-  <img src="https://img.shields.io/badge/Material--UI-0081CB?style=flat-square&logo=material-ui&logoColor=white" alt="Material UI">
-</p>
-
-### ⚙️ Backend & State Management
-<p align="left">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" alt="Node.js">
-  <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" alt="Express.js">
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB">
-  <img src="https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white" alt="Redux">
-</p>
-<!-- my visits -->
-<p align="">
-  <img src="https://komarev.com/ghpvc/?username=yasmina227&color=blue&style=flat-square" alt=" visits" />
-</p>
-
-## 📊 GitHub Contribution 
-
-
-
+</div>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=yasmina227&theme=pink" width="100%" alt="Pink Activity Graph" />
+  <img src="https://img.shields.io/badge/Focus-Full--Stack%20Web%20%26%20AI-F4C2D7?style=for-the-badge&logoColor=4A2535" alt="Focus">
+  <img src="https://img.shields.io/badge/Background-Computer%20Science-FADADD?style=for-the-badge&logoColor=4A2535" alt="Computer Science">
+  <img src="https://komarev.com/ghpvc/?username=yasmina227&label=Profile%20Views&color=E89EB8&style=for-the-badge" alt="Profile Views">
 </p>
-
-
 
 ---
 
-## 📫 Connect With Me
+## 🌸 About Me
 
+I'm a Computer Science student, full-stack MERN developer, and competitive programmer who enjoys turning messy ideas into clean, responsive web applications.
+
+When I'm building interfaces or backend APIs, I care about readable architecture, thoughtful state flow, and interfaces that feel calm and intuitive to use. Outside of web projects, I spend time sharpening algorithmic thinking in C++, experimenting with AI-powered features, and sketching or painting to keep my visual eye sharp.
+
+* 💻 **Building:** Full-stack MERN apps, interactive React UIs, and practical AI integrations
+* 🧠 **Practicing:** Data structures, algorithms, and problem-solving in C++
+* 🌱 **Exploring:** Applied AI workflows, clean system design, and freelance product craft
+
+---
+
+## 🛠️ Tech Stack & Tools
+
+### 🎨 Frontend & UI
 <p align="left">
-  <a href="https://www.linkedin.com/in/yasmin-samak" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="mailto:yasminsamak6@gmail.com"  target="_blank">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-  </a>
-</p>
+  <img src="https://img.shields.io/badge/JavaScript-FADADD?style=for-the-badge&logo=javascript&logoColor=4A2535" alt="JavaScript">
+  <img src="https://img.shields.io/badge/React-F4C2D7?style=for-the-badge&logo=react&logoColor=4A2535" alt="React">
+  <img src="
