@@ -7,7 +7,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Focus-Full--Stack%20Web%20%26%20AI-F4C2D7?style=for-the-badge&logoColor=4A2535" alt="Focus">
   <img src="https://img.shields.io/badge/Background-Computer%20Science-FADADD?style=for-the-badge&logoColor=4A2535" alt="Computer Science">
-  <img src="https://komarev.com/ghpvc/?username=yasmina227&label=Profile%20Views&color=E89EB8&style=for-the-badge" alt="Profile Views">
+  <img src="https://komarev.com/ghpvc/?username=yasmina227&base=1000&label=✨%20Profile%20Views&color=D48399&style=for-the-badge" alt="Profile Views">
 </p>
 
 ---
@@ -30,4 +30,6 @@ When I'm building interfaces or backend APIs, I care about readable architecture
 <p align="left">
   <img src="https://img.shields.io/badge/JavaScript-FADADD?style=for-the-badge&logo=javascript&logoColor=4A2535" alt="JavaScript">
   <img src="https://img.shields.io/badge/React-F4C2D7?style=for-the-badge&logo=react&logoColor=4A2535" alt="React">
-  <img src="
+  <img src="https://img.shields.io/badge/Tailwind_CSS-FADADD?style=for-the-badge&logo=tailwindcss&logoColor=4A2535" alt="Tailwind CSS">
+  <img src="https://img.shields.io/badge/Bootstrap-F4C2D7?style=for-the-badge&logo=bootstrap&logoColor=4A2535" alt="Bootstrap">
+  <img src="https://img.shields.io/badge/MUI-FADADD?style=for-the-badge&logo=mui&logoColor=4A2535" alt="Material UI
